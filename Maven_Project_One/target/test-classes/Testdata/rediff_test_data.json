@@ -1,0 +1,17 @@
+{
+  "register":
+  {
+    "fullName":"Arun Pawar",
+    "rediffId": "arun.test123",
+    "password": "vertex.9522",
+    "retypepassword": "vertex.9522",
+    "day": "22",
+    "month": "01",
+    "year": "1990",
+    "gender": "Female",
+    "country": "Angola",
+    "recoveryEmail": "pawar@gmail.com",
+    "mobile": "9123092310"
+  }
+
+}
